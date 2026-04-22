@@ -1,3 +1,8 @@
-h1 {
-    color: blue;
+ body {
+    color:rgb(216, 48, 126);
+    background-color: rgb(5, 129, 160) ;
+    text-align: center;
 }
+h1 {
+    text-align: center;
+    border: 10px;
